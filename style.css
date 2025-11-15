@@ -1,0 +1,707 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 1rem;
+    direction: rtl;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* Header Section */
+.header {
+    background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+    border-radius: 50px;
+    padding: 1.5rem 2rem;
+    position: relative;
+    margin-bottom: 2rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-title {
+    color: #2563eb;
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.5);
+}
+
+.lesson-badge {
+    position: absolute;
+    left: 2rem;
+    background: white;
+    border: 5px solid #60a5fa;
+    border-radius: 50%;
+    width: 90px;
+    height: 90px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.lesson-badge-label {
+    color: #2563eb;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.lesson-badge-number {
+    color: #ef4444;
+    font-size: 2rem;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.learn-badge {
+    position: absolute;
+    right: 1rem;
+    background: #ec4899;
+    color: white;
+    padding: 1rem 1.5rem;
+    border-radius: 20px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Instruction */
+.instruction {
+    text-align: center;
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 2rem;
+    font-weight: bold;
+}
+
+/* Main Activity Area */
+.activity-area {
+    background: linear-gradient(180deg, #fef3c7 0%, #fde68a 100%);
+    border-radius: 20px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border: 3px solid #fbbf24;
+}
+
+/* Items Row */
+.items-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.item-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    min-width: 120px;
+    max-width: 200px;
+}
+
+.item-img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    filter: drop-shadow(3px 3px 5px rgba(0, 0, 0, 0.3));
+    margin-bottom: 0.5rem;
+    background: white;
+    border-radius: 10px;
+    border: 2px dashed #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.placeholder-text {
+    color: #999;
+    font-size: 0.9rem;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Connected Line */
+.connecting-line {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 0.5rem 0;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #3b82f6;
+    border: 2px solid #1e40af;
+    box-shadow: 0 0 8px rgba(59, 130, 246, 0.6);
+}
+
+/* Bottom item */
+.bottom-item-img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    filter: drop-shadow(2px 2px 4px rgba(0, 0, 0, 0.3));
+    margin-top: 0.5rem;
+    background: white;
+    border-radius: 10px;
+    border: 2px dashed #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Bottom Yellow Box - Counting Section */
+.counting-box {
+    background: linear-gradient(180deg, #fef3c7 0%, #fde68a 100%);
+    border: 3px solid #fbbf24;
+    border-radius: 25px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+.counting-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.count-label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.count-display-box {
+    width: 60px;
+    height: 60px;
+    border: 3px solid #333;
+    border-radius: 8px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+.icon-img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    background: white;
+    border-radius: 50%;
+    padding: 5px;
+}
+
+.comparison-text {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header-title {
+        font-size: 1.8rem;
+    }
+
+    .lesson-badge {
+        width: 70px;
+        height: 70px;
+        left: 0.5rem;
+    }
+
+    .lesson-badge-number {
+        font-size: 1.5rem;
+    }
+
+    .learn-badge {
+        right: 0.5rem;
+        padding: 0.8rem 1.2rem;
+        font-size: 1.1rem;
+    }
+
+    .instruction {
+        font-size: 1.2rem;
+    }
+
+    .item-img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .bottom-item-img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .dot {
+        width: 10px;
+        height: 10px;
+    }
+
+    .counting-row {
+        font-size: 1.1rem;
+    }
+
+    .count-display-box {
+        width: 50px;
+        height: 50px;
+        font-size: 1.5rem;
+    }
+
+    .icon-img {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 1rem;
+    }
+
+    .header {
+        padding: 1rem;
+    }
+
+    .header-title {
+        font-size: 1.5rem;
+    }
+
+    .lesson-badge {
+        width: 60px;
+        height: 60px;
+    }
+
+    .lesson-badge-label {
+        font-size: 0.7rem;
+    }
+
+    .lesson-badge-number {
+        font-size: 1.3rem;
+    }
+
+    .learn-badge {
+        padding: 0.6rem 1rem;
+        font-size: 0.9rem;
+    }
+
+    .item-column {
+        min-width: 80px;
+    }
+
+    .counting-row {
+        font-size: 0.9rem;
+    }
+}
+/*****************************************************/
+   .container {
+       max-width: 1200px;
+       margin: 0 auto;
+       background: white;
+       border-radius: 20px;
+       padding: 2rem;
+       box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+   }
+
+   /* Header Section */
+
+   .lesson-badge {
+       position: absolute;
+       left: 2rem;
+       background: white;
+       border: 5px solid #60a5fa;
+       border-radius: 50%;
+       width: 90px;
+       height: 90px;
+       display: flex;
+       flex-direction: column;
+       align-items: center;
+       justify-content: center;
+       box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+   }
+
+   .lesson-badge-label {
+       color: #2563eb;
+       font-size: 0.9rem;
+       font-weight: bold;
+   }
+
+   .lesson-badge-number {
+       color: #ef4444;
+       font-size: 2rem;
+       font-weight: bold;
+       line-height: 1;
+   }
+
+   .learn-badge {
+       position: absolute;
+       right: 1rem;
+       background: #ec4899;
+       color: white;
+       padding: 1rem 1.5rem;
+       border-radius: 20px;
+       font-size: 1.3rem;
+       font-weight: bold;
+       box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+   }
+
+   /* Instruction */
+   .instruction {
+       text-align: center;
+       font-size: 1.5rem;
+       color: #333;
+       margin-bottom: 2rem;
+       font-weight: bold;
+   }
+
+   /* Main Activity Area */
+   .activity-area {
+       background: linear-gradient(180deg, #fef3c7 0%, #fde68a 100%);
+       border-radius: 20px;
+       padding: 2rem;
+       margin-bottom: 2rem;
+       border: 3px solid #fbbf24;
+   }
+
+   /* Items Display */
+   .items-row {
+       display: flex;
+       justify-content: center;
+       align-items: center;
+       gap: 2rem;
+       margin-bottom: 2rem;
+       flex-wrap: wrap;
+   }
+
+   .item-svg {
+       width: 100px;
+       height: 100px;
+       filter: drop-shadow(3px 3px 5px rgba(0, 0, 0, 0.2));
+       animation: float 3s ease-in-out infinite;
+   }
+
+   .item-svg:nth-child(1) {
+       animation-delay: 0s;
+   }
+
+   .item-svg:nth-child(2) {
+       animation-delay: 0.3s;
+   }
+
+   .item-svg:nth-child(3) {
+       animation-delay: 0.6s;
+   }
+
+   .item-svg:nth-child(4) {
+       animation-delay: 0.9s;
+   }
+
+   @keyframes float {
+
+       0%,
+       100% {
+           transform: translateY(0px);
+       }
+
+       50% {
+           transform: translateY(-10px);
+       }
+   }
+
+   /* Bottom Counting Box */
+   .counting-box {
+       background: linear-gradient(180deg, #fef3c7 0%, #fde68a 100%);
+       border: 3px solid #fbbf24;
+       border-radius: 25px;
+       padding: 2rem;
+       margin-bottom: 2rem;
+   }
+
+   .counting-row {
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       gap: 1rem;
+       margin-bottom: 1.5rem;
+       flex-wrap: wrap;
+       font-size: 1.3rem;
+       font-weight: bold;
+   }
+
+   .count-label {
+       display: flex;
+       align-items: center;
+       gap: 0.5rem;
+   }
+
+   .count-box {
+       width: 70px;
+       height: 70px;
+       border: 3px solid #333;
+       border-radius: 8px;
+       background: white;
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       font-size: 2rem;
+       font-weight: bold;
+       cursor: pointer;
+       transition: all 0.2s;
+       user-select: none;
+       color: #2563eb;
+   }
+
+   .count-box:hover {
+       background: #f3f4f6;
+       transform: scale(1.05);
+   }
+
+   .count-box:active {
+       transform: scale(0.95);
+   }
+
+   .icon-mini {
+       width: 50px;
+       height: 50px;
+       filter: drop-shadow(2px 2px 3px rgba(0, 0, 0, 0.2));
+   }
+
+   .equals-sign {
+       font-size: 2.5rem;
+       color: #ef4444;
+       font-weight: bold;
+   }
+
+   /* Buttons */
+   .button-container {
+       display: flex;
+       justify-content: center;
+       gap: 1rem;
+       margin-top: 1.5rem;
+       flex-wrap: wrap;
+   }
+
+   .btn {
+       padding: 1rem 2rem;
+       font-size: 1.2rem;
+       font-weight: bold;
+       border: none;
+       border-radius: 15px;
+       cursor: pointer;
+       transition: all 0.3s;
+       box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+   }
+
+   .btn-check {
+       background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+       color: white;
+   }
+
+   .btn-check:hover {
+       transform: translateY(-2px);
+       box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+   }
+
+   .btn-retry {
+       background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+       color: white;
+   }
+
+   .btn-retry:hover {
+       transform: translateY(-2px);
+       box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+   }
+
+   /* Feedback */
+   .feedback {
+       text-align: center;
+       padding: 1.5rem;
+       border-radius: 15px;
+       font-size: 1.5rem;
+       font-weight: bold;
+       margin-top: 1rem;
+       display: none;
+       align-items: center;
+       justify-content: center;
+       gap: 1rem;
+   }
+
+   .feedback.success {
+       background: #d1fae5;
+       color: #065f46;
+       border: 3px solid #10b981;
+   }
+
+   .feedback.error {
+       background: #fee2e2;
+       color: #991b1b;
+       border: 3px solid #ef4444;
+   }
+
+   .feedback.show {
+       display: flex;
+   }
+
+   /* Responsive Design */
+   @media (max-width: 768px) {
+       .header-title {
+           font-size: 1.8rem;
+       }
+
+       .lesson-badge {
+           width: 70px;
+           height: 70px;
+           left: 0.5rem;
+       }
+
+       .lesson-badge-number {
+           font-size: 1.5rem;
+       }
+
+       .learn-badge {
+           right: 0.5rem;
+           padding: 0.8rem 1.2rem;
+           font-size: 1.1rem;
+       }
+
+       .instruction {
+           font-size: 1.2rem;
+       }
+
+       .item-svg {
+           width: 80px;
+           height: 80px;
+       }
+
+       .counting-row {
+           font-size: 1.1rem;
+       }
+
+       .count-box {
+           width: 60px;
+           height: 60px;
+           font-size: 1.7rem;
+       }
+
+       .icon-mini {
+           width: 40px;
+           height: 40px;
+       }
+
+       .btn {
+           padding: 0.8rem 1.5rem;
+           font-size: 1rem;
+       }
+   }
+
+   @media (max-width: 480px) {
+       .container {
+           padding: 1rem;
+       }
+
+       .header {
+           padding: 1rem;
+       }
+
+       .header-title {
+           font-size: 1.5rem;
+       }
+
+       .lesson-badge {
+           width: 60px;
+           height: 60px;
+       }
+
+       .lesson-badge-label {
+           font-size: 0.7rem;
+       }
+
+       .lesson-badge-number {
+           font-size: 1.3rem;
+       }
+
+       .learn-badge {
+           padding: 0.6rem 1rem;
+           font-size: 0.9rem;
+       }
+
+       .item-svg {
+           width: 70px;
+           height: 70px;
+       }
+
+       .counting-row {
+           font-size: 0.9rem;
+       }
+
+       .count-box {
+           width: 50px;
+           height: 50px;
+           font-size: 1.4rem;
+       }
+   }
+ /***************************************************888*/
+                
+                 .parent-section {
+                     background: linear-gradient(135deg, #bfdbfe 0%, #93c5fd 100%);
+                     border: 3px solid #3b82f6;
+                     border-radius: 20px;
+                     padding: 2rem;
+                     margin-top: 2rem;
+                     position: relative;
+                 }
+        
+                 .parent-title {
+                     display: inline-block;
+                     background: #10b981;
+                     color: white;
+                     padding: 1rem 2rem;
+                     border-radius: 20px;
+                     font-size: 1.5rem;
+                     font-weight: bold;
+                     margin-bottom: 1.5rem;
+                     box-shadow: 0 4px 10px rgba(16, 185, 129, 0.3);
+                 }
+        
+                 .parent-text {
+                     background: #fef3c7;
+                     border: 3px solid #fbbf24;
+                     border-radius: 15px;
+                     padding: 1.5rem;
+                     font-size: 1.2rem;
+                     font-weight: bold;
+                     color: #333;
+                     line-height: 1.8;
+                 }
+        
